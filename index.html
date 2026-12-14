@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css">
+	<script type="importmap">
+		{"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.js"}}
+	</script>
+
+    <script 
+    src="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet-global.js"
+	integrity="sha256-dptkqQa8wLcbuIJF0NSi6hf3kp8/WMbPnEzgQAyzZqI=" crossorigin="anonymous">
+    </script>
+</head>
+<body>
+    <h1>Wayfinder App</h1>
+	<div id="map" style="height: 950px"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet-global.js"
+	integrity="sha256-dptkqQa8wLcbuIJF0NSi6hf3kp8/WMbPnEzgQAyzZqI=" crossorigin="anonymous"></script>
+
+    <script
+    scr="pathfinder.js"></script>
+
+	<script type="module">
+		import {LeafletMap, TileLayer, Marker, Circle, Polygon} from 'leaflet';
+		const map = new LeafletMap('map').setView([51.505, -0.09], 13);
+		new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+		maxZoom: 19,
+		attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+
+		const Access = new Marker([51.456348869733944, -2.5931851240303083]).addTo(map);
+		Access.bindPopup("<b>Access Creative College</b><br>Opens 9 am - 10 pm.").openPopup();
+		
+		const Tesco = new Marker([51.457210125352525, -2.5912963616091815]).addTo(map);
+		Tesco.bindPopup("<b>Tesco Express</b><br>Mon-Fri open 6am - 11am <br> Sun open 11am - 5pm ").openPopup();
+
+		const Bus_Stop = new Marker([51.45662274950558, -2.5935673197841904]).addTo(map);
+		Bus_Stop.bindPopup("<b>Nelson Street</b><br>Bus stop.").openPopup();
+
+	</script>
+
+</body>
+</html>
