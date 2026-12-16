@@ -69,6 +69,9 @@
 		const CostaCoffee = new Marker([51.45783576608908, -2.5880767431134095]).addTo(map);
 		CostaCoffee.bindPopup("<b>Costa Coffee</b><br> <b>Mon - Sat</b> Open from 7am - 7pm.<br> <b>Sun</b> Open from 7:30am - 6pm <br> <b> Coffee shop <b> <a href=https://www.costa.co.uk/>Costa Website</a> <br> <a href=https://www.google.com/maps/dir/?api=1&destination=33%20Broadway%2C%20Broadmead%2C%20Bristol%20BS1%203EU&travelmode=walking target=_blank rel=noopener>Get directions</a> ").openPopup();
 		
+		const CostaCoffee2 = new Marker([51.45778531746653, -2.5858127671507205]).addTo(map);
+		CostaCoffee2.bindPopup("<b>Costa Coffee</b><br> <b>Mon - Fri</b> Open from 7:30am - 7:30pm.<br> <b>Sat</b> Open from 8am - 7:30pm <br> <b>Sun</b> Open from 8:30am - 5:30pm <br> <b> Coffee shop <b> <a href=https://www.costa.co.uk/>Costa Website</a> <br> <a href=https://www.google.com/maps/dir/?api=1&destination=Cabot%20Circus%20Shopping%20Centre%2C%20SU65%2C%20Block%205%2C%20Bristol%20BS1%203BQ%20Costa%20Coffee&travelmode=walking target=_blank rel=noopener>Get directions</a> ").openPopup();
+
 		const Subway = new Marker([51.45660254570336, -2.589587488063955]).addTo(map);
 		Subway.bindPopup("<b>Subway</b><br> <b>Mon - Sat</b> Open from 9am - 6pm.<br> <b>Sun</b> Open from 10am - 5pm <br> <b> Sandwich shop <b> <a href=https://restaurants.subway.com/united-kingdom/en/bristol/unit-39-galleries-food-court/>Subway Website</a> <br> <a href=https://www.google.com/maps/dir/?api=1&destination=Unit%20Fc05%2C%20Gallery%2C%20Unit%2039%2C%20Food%20Court%2C%20Bristol%20BS1%203XE&travelmode=walking target=_blank rel=noopener>Get directions</a> ").openPopup();
 		
@@ -89,7 +92,7 @@
 		
 		const TheFragranceShop = new Marker([51.45700013179661, -2.5895308044163716]).addTo(map);
 		TheFragranceShop.bindPopup("<b>The Fragrance Shop</b><br> <b> Mon - Sat</b> Open 9am - 6pm <br> <b> Sun<b> Open 11am - 5pm <b> Perfume store <b> <a href=https://www.thefragranceshop.co.uk/>Official website</a> <br> <a href=https://www.google.com/maps/dir/?api=1&destination=The%20Galleries%20Shopping%20Centre%2C%20BG32%2C%20Broadmead%20Gallery%2C%20Callowhill%20Ct%2C%20Bristol%20BS1%203XE%20The%20Fragrance%20shop&travelmode=walking target=_blank rel=noopener>Get directions</a>")
-
+		
 		const restaurants = new LayerGroup([KFC, Greggs, Greggs2, Popeyes, Subway]);
 		
 		const generalstores = new LayerGroup([Tesco, SainsburysLocal, Primark, SportsDirect]);
