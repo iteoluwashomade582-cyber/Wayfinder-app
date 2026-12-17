@@ -17,3 +17,7 @@ Each marker contains:
 - Student-specific tags (e.g. Budget Friendly, Banking, Fast Food)
 - A link to the location's website
 - Directions to the location
+
+---
+# Webpage Screenshot
+<img width="1897" height="925" alt="image" src="https://github.com/user-attachments/assets/d63e0afd-cc65-4240-ac09-7dc640668faa" />
