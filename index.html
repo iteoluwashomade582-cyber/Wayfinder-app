@@ -108,17 +108,17 @@
 		const Barclays = new Marker([51.457445562867726, -2.5892349216857204])
 		Barclays.bindPopup("<b>Barclays</b><br> <b> Mon-Fri</b> Open 9:30am - 4:30pm <br> <b> Sat<b> Open 9:30am - 1pm <b> <a href=https://www.barclays.co.uk/?scrlybrkr=f14a70be&extn=true>Official Barclays website</a> <a href=https://www.google.com/maps/dir/?api=1&destination=55%20Broadmead%2C%20Bristol%20BS1%203EA%20Barclays&travelmode=walking target=_blank rel=noopener>Get directions</a>")
 
-		const FoodandDrink = new LayerGroup([KFC, Greggs, Greggs2, Popeyes, Subway, FrankieandBennys, CostaCoffee, CostaCoffee2, FiveGuys]);
+		const FoodandDrink = new LayerGroup([KFC, Greggs, Greggs2, Popeyes, Subway, FrankieandBennys, CostaCoffee, CostaCoffee2, FiveGuys]).addTo(map);
 		
-		const generalstores = new LayerGroup([Tesco, SainsburysLocal, Lidl, TGJones]);
+		const generalstores = new LayerGroup([Tesco, SainsburysLocal, Lidl, TGJones]).addTo(map);
 
-		const Fashion = new LayerGroup([HandM, TheFragranceShop, SportsDirect, Primark, Boots, TKMaxx])
+		const Fashion = new LayerGroup([HandM, TheFragranceShop, SportsDirect, Primark, Boots, TKMaxx]).addTo(map);
 
-		const Banks = new LayerGroup([Barclays, NatWest])
+		const Banks = new LayerGroup([Barclays, NatWest]).addTo(map);
 
-		const busstops = new LayerGroup([Bus_Stop, CentreBusStop, BristolCoachStation])
+		const busstops = new LayerGroup([Bus_Stop, CentreBusStop, BristolCoachStation]).addTo(map);
 		
-		const colleges = new LayerGroup([Access])
+		const colleges = new LayerGroup([Access]).addTo(map);
 
 		new LayersControl(
 			{"Open Street Map": osm},
